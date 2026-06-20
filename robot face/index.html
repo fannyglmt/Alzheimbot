@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistant IA Alzheimer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- CHOIX PERSONNAGE -->
+
+    <div id="selectionScreen">
+
+        <h2>
+            Avec qui souhaitez-vous parler ?
+        </h2>
+
+        <button onclick="selectCharacter('female')">
+            Femme
+        </button>
+
+        <button onclick="selectCharacter('male')">
+            Homme
+        </button>
+
+        <button onclick="selectCharacter('random')">
+            Peu importe
+        </button>
+
+    </div>
+
+    <!-- VISAGE -->
+
+    <div class="human-face" id="face">
+
+        <!-- CHEVEUX -->
+        <div class="hair"></div>
+
+        <!-- YEUX -->
+        <div class="eyes">
+
+            <div class="eye">
+                <div class="iris">
+                    <div class="pupil"></div>
+                </div>
+            </div>
+
+            <div class="eye">
+                <div class="iris">
+                    <div class="pupil"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SOURCILS -->
+        <div class="eyebrows">
+
+            <div class="eyebrow"></div>
+
+            <div class="eyebrow"></div>
+
+        </div>
+
+        <!-- NEZ -->
+        <div class="nose"></div>
+
+        <!-- BOUCHE -->
+        <div class="mouth" id="mouth"></div>
+
+    </div>
+
+    <!-- BOUTON -->
+
+    <button id="startBtn">
+        Démarrer la conversation
+    </button>
+
+    <!-- STATUS -->
+
+    <div id="status">
+        En attente...
+    </div>
+
+</div>
+<div id="surveyButtons" style="display:none;">
+
+    <h3 id="surveyQuestion"></h3>
+
+    <div class="ratingButtons">
+
+        <button onclick="submitRating(1)">1</button>
+
+        <button onclick="submitRating(2)">2</button>
+
+        <button onclick="submitRating(3)">3</button>
+
+        <button onclick="submitRating(4)">4</button>
+
+        <button onclick="submitRating(5)">5</button>
+
+    </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>

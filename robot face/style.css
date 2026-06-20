@@ -1,0 +1,335 @@
+body {
+
+    margin: 0;
+
+    background:
+        linear-gradient(
+            to bottom,
+            #dce7f5,
+            #ffffff
+        );
+
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-family: Arial;
+}
+
+.container {
+
+    text-align: center;
+}
+
+/* CHOIX PERSONNAGE */
+
+#selectionScreen {
+
+    margin-bottom: 30px;
+}
+
+/* VISAGE */
+
+.human-face {
+
+    width: 360px;
+
+    height: 500px;
+
+    background: #f1c27d;
+
+    border-radius: 45% 45% 42% 42%;
+
+    position: relative;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.3);
+
+    overflow: hidden;
+
+    animation:
+        breathing 4s infinite ease-in-out;
+}
+
+/* VERSION FEMME */
+
+.female .hair {
+
+    background: #7a3e2b;
+
+    height: 150px;
+}
+
+/* VERSION HOMME */
+
+.male .hair {
+
+    background: #2c2c2c;
+
+    height: 90px;
+}
+
+/* CHEVEUX */
+
+.hair {
+
+    width: 100%;
+
+    position: absolute;
+
+    top: 0;
+
+    border-radius: 50% 50% 20% 20%;
+}
+
+/* YEUX */
+
+.eyes {
+
+    position: absolute;
+
+    top: 170px;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-around;
+}
+
+.eye {
+
+    width: 85px;
+
+    height: 45px;
+
+    background: white;
+
+    border-radius: 50%;
+
+    position: relative;
+
+    overflow: hidden;
+
+    animation:
+        blink 5s infinite;
+
+    transition: 0.3s;
+
+    border: 2px solid #c9b1a0;
+}
+
+.iris {
+
+    width: 35px;
+
+    height: 35px;
+
+    background: #4a7bb7;
+
+    border-radius: 50%;
+
+    position: absolute;
+
+    top: 5px;
+
+    left: 25px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.pupil {
+
+    width: 15px;
+
+    height: 15px;
+
+    background: black;
+
+    border-radius: 50%;
+}
+
+/* SOURCILS */
+
+.eyebrows {
+
+    position: absolute;
+
+    top: 145px;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-around;
+}
+
+.eyebrow {
+
+    width: 80px;
+
+    height: 8px;
+
+    background: #4a2f1f;
+
+    border-radius: 10px;
+}
+
+/* NEZ */
+
+.nose {
+
+    width: 24px;
+
+    height: 70px;
+
+    background: #d19b65;
+
+    position: absolute;
+
+    top: 230px;
+
+    left: 168px;
+
+    border-radius: 20px;
+}
+
+/* BOUCHE */
+
+.mouth {
+
+    width: 130px;
+
+    height: 28px;
+
+    background: #8b0000;
+
+    position: absolute;
+
+    bottom: 95px;
+
+    left: 115px;
+
+    border-radius: 0 0 80px 80px;
+
+    transition: 0.1s;
+}
+
+.talking {
+
+    height: 70px;
+}
+
+/* MODES */
+
+.listening .eye {
+
+    transform: scale(1.08);
+}
+
+.thinking .eye {
+
+    transform: translateY(4px);
+}
+
+/* CLIGNEMENT */
+
+@keyframes blink {
+
+    0%, 95%, 100% {
+
+        height: 45px;
+    }
+
+    97% {
+
+        height: 5px;
+    }
+}
+
+/* RESPIRATION */
+
+@keyframes breathing {
+
+    0%, 100% {
+
+        transform: translateY(0px);
+    }
+
+    50% {
+
+        transform: translateY(-4px);
+    }
+}
+
+/* BOUTONS */
+
+button {
+
+    margin-top: 20px;
+
+    padding: 16px 28px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: #4a90e2;
+
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    background: #357abd;
+
+    transform: scale(1.03);
+}
+
+/* STATUS */
+
+#status {
+
+    margin-top: 20px;
+
+    font-size: 20px;
+
+    font-weight: bold;
+
+    color: #333;
+}
+.ratingButtons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-top: 20px;
+}
+
+.ratingButtons button {
+
+    width: 60px;
+
+    height: 60px;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+}
